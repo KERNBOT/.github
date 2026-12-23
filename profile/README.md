@@ -31,6 +31,7 @@ KERN Code is designed to operate without reliance on large language models.
 - [Website](https://kernbot.com)
 - [X](https://x.com/KernbotCom)
 - [Facebook](https://www.facebook.com/kernbotcom/)
+- [Discord – Join the KERN Code™ Community](https://discord.gg/He9pHxVJa)
 - Contact: support@kernbot.com
 
 ---
